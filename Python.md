@@ -28,11 +28,7 @@ else:
     controls.throttle = 0
 ```
 
-### Keep in mind
-- Indenting matters - look at how my code is indented
-- Compare things using `==` (equals), `>`, `<`, `>=`, `<=`
-- End your `if` and `else` lines with a colon
-
+### Comments
 You should use comments in your code to help document your thoughts. Start a line with # to comment:
 
 ```python
@@ -44,6 +40,11 @@ if car.speed < 500:
 else:
     controls.throttle = 0
 ```
+
+### Keep in mind
+- Indenting matters - look at how my code is indented
+- Compare things using `==` (equals), `>`, `<`, `>=`, `<=`
+- End your `if` and `else` lines with a colon
 
 Open up "bot_actions.py" and you should see something like this:
 ```python
