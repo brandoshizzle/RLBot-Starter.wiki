@@ -1,6 +1,33 @@
 # How to write code in Python
 
-Your bot will be written in Python and will almost exclusively consist of "if/elif/else" statements. Those look like this:
+Your bot will be written in Python and will almost exclusively consist of "if/elif/else" statements. 
+
+Open up "bot_actions.py" and you should see something like this:
+```python
+def bot_actions(
+    self,
+    packet,
+    controls,
+    car,
+    ball,
+    teammate,
+    opponent_1,
+    opponent_2,
+    my_net,
+    opponent_net,
+):
+    
+    # YOUR CODE GOES BELOW HERE
+
+    # By default we will chase the ball, but target_location can be changed later
+    target_location = ball.location
+
+    # YOUR CODE GOES ABOVE HERE
+    # Don't change this
+    return controls, target_location, quick_chat
+```
+
+An if/else statement looks like this:
 
 ```python
 if car.speed < 500:
@@ -29,7 +56,7 @@ You should use comments in your code to help document your thoughts. Start a lin
 # When car is going slow, apply throttle
 if car.speed < 500:
     controls.throttle = 1.0
-# If car is faster than 500, turn the throttle off
+# If car speed is 500 or faster, turn the throttle off
 else:
     controls.throttle = 0
 ```
